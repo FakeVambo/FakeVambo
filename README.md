@@ -5,9 +5,6 @@
 ## About Me
 Oh, you want to know about me? Well, I'm just your average, ordinary student trying to make my way through the ups and downs of life. I enjoy exploring new things, learning from experiences, and finding happiness in the little moments.
 
-## GitHub Stats
-<p>&nbsp;<img align="center" src="https://awesome-github-stats.azurewebsites.net/user-stats/FakeVambo?cardType=github&theme=outrun" alt="fakevambo" /></p>
-
 ## Contact Me
 <p align="left">
 <a href="mailto:fakevambo07@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Vambo" height="25" width="35" /></a>
